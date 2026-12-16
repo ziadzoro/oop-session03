@@ -1,0 +1,16 @@
+C:\Users\DELL\source\repos\kosbra\kosbra\bin\Debug\net10.0\kosbra.exe
+C:\Users\DELL\source\repos\kosbra\kosbra\bin\Debug\net10.0\kosbra.deps.json
+C:\Users\DELL\source\repos\kosbra\kosbra\bin\Debug\net10.0\kosbra.runtimeconfig.json
+C:\Users\DELL\source\repos\kosbra\kosbra\bin\Debug\net10.0\kosbra.runtimeconfig.dev.json
+C:\Users\DELL\source\repos\kosbra\kosbra\bin\Debug\net10.0\kosbra.dll
+C:\Users\DELL\source\repos\kosbra\kosbra\bin\Debug\net10.0\kosbra.pdb
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\kosbra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\kosbra.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\kosbra.AssemblyInfo.cs
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\kosbra.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\kosbra.dll
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\refint\kosbra.dll
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\kosbra.pdb
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\kosbra.genruntimeconfig.cache
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\ref\kosbra.dll
+C:\Users\DELL\source\repos\kosbra\kosbra\obj\Debug\net10.0\kosbra.csproj.Up2Date
